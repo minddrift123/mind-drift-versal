@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - Mind Drift</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="focus-mode"></body>
+
+<nav>
+    <h2>Mind Drift Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+</nav>
+<div class="dashboard">
+
+    <div class="left-panel">
+        <h2>Focus Stats</h2>
+        <p>Sessions Completed: <span id="sessionCount">0</span></p>
+        <p>Productivity Score: <span id="score">0</span></p>
+        <p id="level"></p>
+
+        <h3>AI Suggestion</h3>
+        <p id="aiSuggestion"></p>
+    </div>
+
+    <div class="right-panel">
+        <h1 id="mode">Focus Time</h1>
+        <h2 id="timer">25:00</h2>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+
+        <p id="status"></p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<p>Sessions Completed: <span id="sessionCount">0</span></p>
+<p>Productivity Score: <span id="score">0</span></p>
+<p id="level"></p>
+<h3>AI Productivity Suggestion</h3>
+<p id="aiSuggestion"></p>

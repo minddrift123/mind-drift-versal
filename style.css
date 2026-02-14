@@ -1,0 +1,86 @@
+/* Smooth transition for background */
+body {
+    transition: background 0.8s ease;
+}
+
+/* Focus Mode Background */
+.focus-mode {
+    background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+/* Break Mode Background */
+.break-mode {
+    background: linear-gradient(to right, #11998e, #38ef7d);
+}
+
+/* Timer Animation */
+#timer {
+    font-size: 50px;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.animate {
+    transform: scale(1.2);
+    opacity: 0.7;
+}
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+nav {
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero {
+    margin-top: 100px;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+  .dashboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.left-panel {
+    width: 30%;
+    background: rgba(0,0,0,0.3);
+    padding: 20px;
+    border-radius: 10px;
+    margin-right: 40px;
+}
+
+.right-panel {
+    text-align: center;
+}
+
+button {
+    padding: 8px 18px;
+    margin: 5px;
+    border-radius: 5px;
+}  border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
